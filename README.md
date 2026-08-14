@@ -58,6 +58,6 @@ Incident 1-2: Moderate Risk 🟡
 
 Incident > 3: High Risk Area ⚠️
 
-👤 Author
+Author
 Shwe Wutt Yee Hlaing - ( University of Computer Studies Taunggyi
 )
