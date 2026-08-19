@@ -12,7 +12,7 @@ Easy Reporting: မြေပုံပေါ်တွင် တိုက်ရိ
 Data Analysis: မှုခင်းအမျိုးအစားနှင့် အချိန်အလိုက် ဖြစ်ပွားမှုနှုန်းကို Chart များဖြင့် လေ့လာနိုင်ခြင်း။
 
 Tech Stack (အသုံးပြုထားသော နည်းပညာများ)
-Language: Python 3.x
+Language: Python 3.10
 
 Framework: Streamlit
 
